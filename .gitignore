@@ -1,0 +1,13 @@
+.credentials.json
+.last-cleanup
+harness-env.sh
+settings.json
+
+/backups
+/cache
+/downloads
+/file-history
+/ide
+/session-env
+/sessions
+/shell-snapshots
